@@ -1,0 +1,15 @@
+<!-- Plak deze regels in ios/App/App/Info.plist, binnen de bovenste <dict> ... </dict> -->
+
+<!-- Slaat de exportvraag over versleuteling over bij elke upload (de app gebruikt alleen standaard HTTPS) -->
+<key>ITSAppUsesNonExemptEncryption</key>
+<false/>
+
+<!-- Lichte tekst in de statusbalk, ook voordat de app geladen is -->
+<key>UIStatusBarStyle</key>
+<string>UIStatusBarStyleLightContent</string>
+
+<!-- Alleen staand gebruiken op de iPhone -->
+<key>UISupportedInterfaceOrientations</key>
+<array>
+  <string>UIInterfaceOrientationPortrait</string>
+</array>
