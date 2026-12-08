@@ -1,0 +1,14 @@
+{
+  "appId": "nl.bgenda.app",
+  "appName": "Bgenda",
+  "webDir": "dist",
+  "backgroundColor": "#0A0A0A",
+  "ios": {
+    "backgroundColor": "#0A0A0A",
+    "contentInset": "never"
+  },
+  "plugins": {
+    "CapacitorHttp": { "enabled": true },
+    "LocalNotifications": { "iconColor": "#EDEDED" }
+  }
+}

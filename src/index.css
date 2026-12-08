@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* VOICE everyday, calm tool, night mode
+   IDEA a black notebook: hours as faint rules, blocks as grey slips with a coloured edge
+   PICTURE the live timeline itself, 07:00 to 23:00, with the red now-line
+   COLOUR ground #0A0A0A, blocks #161616, ink #EDEDED, greys #A0A0A0 #5F5F5F; source colour only as a thin edge; red #D64545 for now
+   TYPE Inter, weights 600 / 500 / 400
+   LAYOUT phone-width column; on desktop a centred 430px frame on black */
+:root{color-scheme:dark}
+html,body{height:100%}
+body{margin:0;background:#000;color:#EDEDED;font-family:Inter,system-ui,sans-serif;overflow:hidden}
+#root{height:100%}
+.tnum{font-variant-numeric:tabular-nums}
+.noscroll::-webkit-scrollbar{display:none}
+.sheet{animation:up .22s ease-out}
+@keyframes up{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.sheet{animation:none}}
+input,select,textarea{font-size:16px}
